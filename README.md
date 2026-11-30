@@ -2,8 +2,11 @@
 
 React + TypeScript frontend for a 5×5 warehouse floor with role-based access (admin, auditor, technician).
 
-**API repository:** see sibling [`wms-api`](../wms-api) / linked public GitHub API repo  
-**API setup:** [wms-api/README.md](https://github.com/REPLACE_OWNER/wms-api#readme)
+| | |
+| --- | --- |
+| **UI repo** | https://github.com/kingpranav21/wms-ui |
+| **API repo** | https://github.com/kingpranav21/wms-api |
+| **API setup** | https://github.com/kingpranav21/wms-api#readme |
 
 **Supported Node.js:** 20+
 
@@ -17,7 +20,7 @@ React + TypeScript frontend for a 5×5 warehouse floor with role-based access (a
 
 ## Local setup
 
-Start the API first (see API README), then:
+Start the API first (see [API README](https://github.com/kingpranav21/wms-api#readme)), then:
 
 ```bash
 npm install
@@ -72,6 +75,8 @@ npm test
 - technician cannot open user admin
 ```
 
+JSON report: `playwright-results.json` (committed sample from local run).
+
 ## Documentation
 
 - [DESIGN.md](./DESIGN.md) — architecture, permissions, validation, chart meaning
@@ -79,9 +84,16 @@ npm test
 
 ## Hosted demo
 
-- UI: _(filled after deploy)_
-- API: _(filled after deploy)_
-- Login: UI `/login`
+Deploy API (Render + Postgres recommended; see `render.yaml` in the API repo) and UI (Vercel/Cloudflare Pages). Set:
+
+- API: `DATABASE_URL`, `CORS_ALLOWED_ORIGINS`, `DJANGO_ALLOWED_HOSTS`, `EVAL_*_PASSWORD`
+- UI build: `VITE_API_BASE_URL=<https API origin>`
+
+Then fill hosted URLs below / in the submission form:
+
+- UI: _(set after deploy)_
+- API: _(set after deploy)_
+- Login: `<UI>/login`
 
 ## Known limitations
 
