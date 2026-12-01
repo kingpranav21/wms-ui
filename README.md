@@ -84,16 +84,11 @@ JSON report: `playwright-results.json` (committed sample from local run).
 
 ## Hosted demo
 
-Deploy API (Render + Postgres recommended; see `render.yaml` in the API repo) and UI (Vercel/Cloudflare Pages). Set:
+- UI: https://wms-ui-five.vercel.app
+- API: https://wms-api-lime.vercel.app
+- Login: https://wms-ui-five.vercel.app/login
 
-- API: `DATABASE_URL`, `CORS_ALLOWED_ORIGINS`, `DJANGO_ALLOWED_HOSTS`, `EVAL_*_PASSWORD`
-- UI build: `VITE_API_BASE_URL=<https API origin>`
-
-Then fill hosted URLs below / in the submission form:
-
-- UI: _(set after deploy)_
-- API: _(set after deploy)_
-- Login: `<UI>/login`
+API is Django on Vercel + Neon Postgres. Alternate Render free deploy is documented in the API repo (`render.yaml`).
 
 ## Known limitations
 
